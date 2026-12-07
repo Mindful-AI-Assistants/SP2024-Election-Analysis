@@ -23,7 +23,7 @@ scikit-learn==1.7.2
 # Bibliotecas para machine learning
 
 keras==3.12.4
-tensorflow==2.21.0
+tensorflow==2.22.0
 
 
 
